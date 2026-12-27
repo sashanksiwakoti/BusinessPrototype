@@ -27,3 +27,11 @@ a:focus-visible,button:focus-visible,video:focus-visible,#gallery:focus-visible{
 .dot.on span{background:#6B2F52}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){.slide.on,.slide.off{transition:none}}
+/* Menu boxes at the top */
+header nav{gap:8px!important}
+header nav a{padding:0 16px;border:1px solid #B4819B;border-radius:12px;background:#fff;color:#6B2F52}
+header nav a:hover{background:#6B2F52;border-color:#6B2F52;color:#fff}
+@media (max-width:700px){
+header nav{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));width:100%;margin-top:8px}
+header nav a{padding:0;text-align:center;font-size:14px}
+}
