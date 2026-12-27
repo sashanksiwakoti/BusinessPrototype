@@ -27,11 +27,13 @@ a:focus-visible,button:focus-visible,video:focus-visible,#gallery:focus-visible{
 .dot.on span{background:#6B2F52}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){.slide.on,.slide.off{transition:none}}
-/* Menu boxes at the top */
-header nav{gap:8px!important}
-header nav a{padding:0 16px;border-radius:12px;background:#6B2F52;color:#fff}
-header nav a:hover{background:#3A2233;color:#fff}
+/* Top bar */
+header{max-width:none!important;padding:16px max(24px,calc((100% - 1200px)/2))!important;gap:10px 32px!important;background:#3A2233}
+header>a:first-child{color:#F8F3F6!important}
+header nav a{color:#F8F3F6}
+header nav a:hover{color:#E3BFD0}
+header a:focus-visible{outline-color:#E3BFD0}
 @media (max-width:700px){
-header nav{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));width:100%;margin-top:8px}
-header nav a{padding:0;text-align:center;font-size:14px}
+header nav{display:grid!important;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 8px!important;width:100%}
+header nav a{font-size:clamp(13px,3.9vw,15px);white-space:nowrap}
 }
