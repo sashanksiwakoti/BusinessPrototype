@@ -1,3 +1,0 @@
-# Netlify reads this file. There is nothing to build: it publishes the "site" folder as it is.
-[build]
-  publish = "site"
